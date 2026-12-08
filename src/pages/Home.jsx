@@ -19,6 +19,7 @@ import Faq from '../components/Faq'
 import Cta from '../components/Cta'
 import Footer from '../components/Footer'
 import ChatWidget from '../components/ChatWidget'
+import MapSection from '../components/MapSection.jsx';
 
 export default function Home() {
   return (
@@ -32,6 +33,7 @@ export default function Home() {
         <HowItWorks />
         <Testimonials />
         <Faq />
+        <MapSection/>
         <Cta />
       </main>
       <Footer />

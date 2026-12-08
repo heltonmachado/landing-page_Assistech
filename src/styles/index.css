@@ -176,3 +176,71 @@ textarea { height:78px; padding:10px 14px; resize:none; }
 .typing-dots span:nth-child(2) { animation-delay: 0.2s; }
 .typing-dots span:nth-child(3) { animation-delay: 0.4s; }
 @keyframes typingBlink { 0%, 100% { opacity: 0.2; transform: translateY(0); } 50% { opacity: 1; transform: translateY(-3px); } }
+
+/* Seção Mapa - Assistech */
+.map-section {
+  padding: 64px 20px;
+  background: #f8fafc;
+}
+.map-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.map-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+.map-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #0b1b33;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.map-title {
+  margin: 14px 0 8px;
+  font-size: 32px;
+  color: #0b1b33;
+}
+.map-address {
+  color: #475569;
+  font-size: 17px;
+}
+.map-frame-wrap {
+  height: 420px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  background: #fff;
+}
+.map-frame {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.map-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.btn-map,
+.btn-whatsapp-map {
+  padding: 12px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+}
+.btn-map {
+  background: #0b1b33;
+  color: #fff;
+}
+.btn-whatsapp-map {
+  background: #25d366;
+  color: #fff;
+}
