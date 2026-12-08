@@ -12,8 +12,8 @@ export default function Header() {
     <header className="header">
       <div className="container header-inner">
         {/* Logo: imagem + texto. A imagem está em /public/logo.png */}
-        <a href="#" className="logo-wrap" aria-label="Assietch - Início">
-          <img src="/logo.png" alt="ATC Assietch" width="52" height="52" />
+        <a href="#" className="logo-wrap" aria-label="Assistech - Início">
+          <img src="/logo.png" alt="ATC Assistech" width="52" height="52" />
           <span>
             <span className="logo-text">ASSIS<span>TECH</span></span>
             <span className="logo-sub">ASSISTÊNCIA TÉCNICA</span>
