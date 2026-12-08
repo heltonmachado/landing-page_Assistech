@@ -16,7 +16,7 @@ export default function Footer() {
           <div className="logo-wrap">
             <img src="/logo.png" alt="Assietch" width="52" height="52" />
             <div>
-              <div className="logo-text">ASSI<span>ETCH</span></div>
+              <div className="logo-text">ASSIS<span>TECH</span></div>
               <div className="logo-sub">ASSISTÊNCIA TÉCNICA</div>
             </div>
           </div>
