@@ -10,7 +10,7 @@ export default function Testimonials() {
     <section id="depoimentos" className="section section-white">
       <div className="container">
         <h2>O que os clientes <em>falam?</em></h2>
-        <p className="section-sub">Quem consertou na Assietch, recomenda.</p>
+        <p className="section-sub">Quem consertou na Assistech, recomenda.</p>
         <div className="grid">
           {TESTIMONIALS.map((t) => (
             <blockquote key={t.id} className="testi">
