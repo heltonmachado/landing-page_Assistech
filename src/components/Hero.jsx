@@ -22,7 +22,7 @@ export default function Hero() {
       <div className="container hero-grid">
         <div>
           <span className="badge">⭐ {CONFIG.rating} • Orçamento Grátis • Belém-PA</span>
-          <h1>Seu aparelho quebrou? A <em>Assietch</em> conserta hoje!</h1>
+          <h1>Seu aparelho quebrou? A <em>Assistech</em> conserta hoje!</h1>
           <p>Assistência técnica especializada em Notebook, Impressora, Celular, TV, Microondas, Som e Hoverboard. Reparos com rapidez e garantia.</p>
           <div className="hero-actions">
             <a className="btn" href={whatsappLink(WHATSAPP_MESSAGES.generic)} target="_blank" rel="noreferrer">💬 Pedir Orçamento Grátis</a>
