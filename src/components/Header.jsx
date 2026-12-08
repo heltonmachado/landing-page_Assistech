@@ -15,7 +15,7 @@ export default function Header() {
         <a href="#" className="logo-wrap" aria-label="Assietch - Início">
           <img src="/logo.png" alt="ATC Assietch" width="52" height="52" />
           <span>
-            <span className="logo-text">ASSI<span>ETCH</span></span>
+            <span className="logo-text">ASSIS<span>TECH</span></span>
             <span className="logo-sub">ASSISTÊNCIA TÉCNICA</span>
           </span>
         </a>
