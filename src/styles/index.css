@@ -244,3 +244,21 @@ textarea { height:78px; padding:10px 14px; resize:none; }
   background: #25d366;
   color: #fff;
 }
+/* só baixa + centraliza o botão WhatsApp - sem mudar cor/tamanho */
+.card-form .btn-whatsapp,
+.card-form button[type="submit"] {
+  margin: 18px auto 0 auto !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: fit-content !important;
+  text-align: center !important;
+}
+.card-form {
+  text-align: center;
+}
+.card-form label,
+.card-form input,
+.card-form select {
+  text-align: left;
+}
