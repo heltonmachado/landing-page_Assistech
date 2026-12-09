@@ -74,6 +74,14 @@ export const SERVICES = [
     alt: 'Manutenção de microfone sem fio',
     device: 'Microfone',
   },
+  {
+    id: 'mesa-de-som',
+    title: 'Manutenção de Mesa de Som',
+    description: 'Mesa de som sem som, com chiado, canal falhando, potenciômetro, fader, fonte, entrada XLR / P10, USB e Bluetooth.',
+    image: '/mesa-de-som.png',
+    alt: 'Manutenção de mesa de som',
+    device: 'Mesa de Som',
+  },
 ]
 
 // Opções do <select> do formulário (LeadForm)
