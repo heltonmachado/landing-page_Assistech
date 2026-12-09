@@ -66,6 +66,14 @@ export const SERVICES = [
     alt: 'Bateria de caixa JBL em recuperação na Assistech',
     device: 'Caixa JBL - Bateria',
   },
+  {
+    id: 'microfone-sem-fio',
+    title: 'Manutenção de Microfones',
+    description: 'Microfone sem fio sem som, com chiado, falhando, não conecta, troca de cápsula, chave, compartimento de pilha e receptor.',
+    image: '/microfone.png',
+    alt: 'Manutenção de microfone sem fio',
+    device: 'Microfone',
+  },
 ]
 
 // Opções do <select> do formulário (LeadForm)
