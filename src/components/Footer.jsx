@@ -36,7 +36,7 @@ export default function Footer() {
           <a href="#servicos">TV • Microondas • Som • Hoverboard</a>
         </div>
       </div>
-      <div className="container rodape-copy">© 2026 {CONFIG.businessName} - Assistência Técnica • Feito por Souza Dev</div>
+      <div className="container rodape-copy">© 2026 {CONFIG.businessName} - Assistência Técnica • Desenvolvedor Helton Machado • Todos os direitos reservados</div>
     </div>
   )
 }
