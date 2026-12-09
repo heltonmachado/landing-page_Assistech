@@ -95,5 +95,6 @@ export const DEVICE_OPTIONS = [
   'Caixa de Som',
   'Microfone',
   'Bateria JBL',
+  'Mesa de Som',
   'Hoverboard',
 ]
