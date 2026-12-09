@@ -71,10 +71,10 @@ textarea { height:78px; padding:10px 14px; resize:none; }
 .card { background:#fff; border:1.5px solid #E2E8F0; border-radius:16px; overflow:hidden; display:flex; flex-direction:column; transition:.2s; }
 .card:hover { transform:translateY(-3px); box-shadow:0 14px 30px rgba(0,0,0,.12); }
 /* IMAGENS PROFISSIONAIS - sem distorcer */
-.banner-wrap { position:relative; width:100%; height:420px; overflow:hidden; background:#000; }
-.banner { width:100%; height:100%; object-fit:cover; object-position:center 35%; display:block; }
+.banner-wrap { position:relative; width:100%; height:auto; overflow:hidden; background:#000; }
+.banner { width:100%; height:100%; object-fit:contain; object-position:center; display:block; }
 .banner-overlay { position:absolute; inset:0; background:linear-gradient(to top, rgba(0,0,0,.55), transparent 55%); pointer-events:none; }
-@media(max-width:640px){ .banner-wrap{ height:230px; } }
+@media(max-width:640px){ .banner-wrap{ height:auto; } }
 .card-img { height:190px; display:flex; align-items:center; justify-content:center; background:#F8FAFC; padding:18px; border-bottom:1px solid #EEF2F7; overflow:hidden; }
 .card-img img { max-width:100%; max-height:100%; width:auto; height:auto; object-fit:contain; display:block; }
 .card { overflow:hidden; }
@@ -120,7 +120,7 @@ textarea { height:78px; padding:10px 14px; resize:none; }
 .hero-grid { align-items:start; }
 .proofs { gap:12px; }
 .section { padding:72px 0; }
-@media(max-width:860px){ .banner-wrap{ height:300px; } }
+@media(max-width:860px){ .banner-wrap{ height:auto; } }
 
 /* Senior - extras */
 .hero-actions { display:flex; gap:12px; flex-wrap:wrap; }
