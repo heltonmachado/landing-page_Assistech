@@ -103,17 +103,7 @@ a {
   z-index: 50;
   border-bottom: 1px solid #262626;
 }
-.header-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  height: 96px;
-  max-width: 1150px;
-  width: 100%;
-  margin: 0 auto;
-  padding: 0 16px;
-}
+.header-inner { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 24px; }
 .logo-wrap {
   display: flex;
   align-items: center;
@@ -145,16 +135,7 @@ a {
   font-weight: 600;
   letter-spacing: 1.5px;
 }
-.nav {
-  display: flex;
-  gap: 32px;
-  flex: 1;
-  justify-content: center;
-  color: #E5E5E5;
-  font-weight: 600;
-  font-size: 16px;
-  white-space: nowrap;
-}
+.nav { display: flex; gap: 32px; justify-self: center; justify-content: center; color: #E5E5E5; font-weight: 600; font-size: 16px; white-space: nowrap; }
 .nav a:hover {
   color: var(--orange);
 }
@@ -972,4 +953,89 @@ header a[href*="whatsapp"] {
   .hero h1 { font-size: 56px; }
   .grid { grid-template-columns: repeat(3, 1fr); }
   .steps { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* Menu no centro exato */
+.logo-wrap { justify-self: start; }
+.header .btn-whatsapp,
+header a[href*="wa.me"],
+header a[href*="whatsapp"] { justify-self: end; }
+
+/* FAQ mais estreito e centralizado - nao fica tao largo */
+.faq-item {
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* FAQ - titulo e subtitulo no centro */
+.faq-header,
+.faq-title,
+.faq-subtitle,
+section#faq h2,
+section#faq p {
+  text-align: center;
+}
+.faq-header {
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* FAQ - subtitulo no centro, igual ao titulo */
+.faq-header,
+section#faq .faq-header,
+#faq .faq-header {
+  display: block !important;
+  text-align: center !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+.faq-subtitle,
+.faq-header p,
+section#faq .faq-header p,
+#faq > p,
+#faq .faq-subtitle {
+  display: block !important;
+  width: 100% !important;
+  max-width: 860px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center !important;
+}
+
+/* FAQ - subtitulo no centro - classe real e section-sub */
+#faq { text-align: center; }
+#faq h2 { text-align: center; }
+#faq .section-sub {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  display: block !important;
+  width: 100% !important;
+}
+
+/* Depoimentos - melhoria leve, sem mexer no texto */
+.testi {
+  position: relative;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.testi:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0,0,0,.08);
+}
+.testi::before {
+  content: "“";
+  position: absolute;
+  top: 8px;
+  right: 16px;
+  font-size: 64px;
+  line-height: 1;
+  color: #ff7a00;
+  opacity: .18;
+}
+.stars {
+  color: #ffb400;
+  font-size: 18px;
+  letter-spacing: 2px;
 }
