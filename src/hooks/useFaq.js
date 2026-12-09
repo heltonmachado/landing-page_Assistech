@@ -1,8 +1,8 @@
 // ============================================================
 // PASTA 4/6 - HOOKS | src/hooks/useFaq.js
 // O QUE É: Hook que controla qual FAQ está aberta.
-// PARA ATUALIZAR: Se quiser que nenhuma comece aberta, troque useState(1) por useState(0).
-// Se quiser que a primeira abra, deixe useState(1).
+// PARA ATUALIZAR: Se quiser que nenhuma comece aberta, troque useState(0) por useState(0).
+// Se quiser que a primeira abra, deixe useState(0).
 // ============================================================
 import { useState } from 'react'
 

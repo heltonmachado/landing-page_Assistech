@@ -3,13 +3,13 @@
 // O QUE É: Seção #faq com acordeão.
 // PARA ATUALIZAR:
 // - Perguntas/respostas: edite src/data/faqs.js
-// - Qual começa aberta: edite useFaq(1) em src/hooks/useFaq.js
+// - Qual começa aberta: edite useFaq(0) em src/hooks/useFaq.js
 // ============================================================
 import { FAQS } from '../data/faqs'
 import { useFaq } from '../hooks/useFaq'
 
 export default function Faq() {
-  const { openId, toggle } = useFaq(1)
+  const { openId, toggle } = useFaq(0)
 
   return (
     <section id="faq" className="section section-black">
