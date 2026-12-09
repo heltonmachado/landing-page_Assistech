@@ -77,6 +77,7 @@ export const DEVICE_OPTIONS = [
   'Televisor',
   'Microondas',
   'Caixa de Som',
+  'Microfone',
   'Bateria JBL',
   'Hoverboard',
 ]
