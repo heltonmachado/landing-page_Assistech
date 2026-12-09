@@ -33,13 +33,13 @@ export default function LeadForm() {
       <label className="label" htmlFor="problem">O que está acontecendo?</label>
       <input id="problem" className="input" type="text" placeholder="Ex: Não liga, tela quebrada, não imprime..." value={problem} onChange={(e) => setProblem(e.target.value)} />
       {smartTip && (
-        <div style={{ marginTop: '8px', padding: '10px 12px', borderRadius: '10px', background: '#eff6ff', border: '1px solid #bfdbfe', fontSize: '14px', lineHeight: '1.4', color: '#1e3a8a' }}>
+        <div className="smart-tip">
           <strong>Atendimento inteligente: </strong>{smartTip}
         </div>
       )}
 
-      <button type="submit" className="btn btn-green" style={{ width: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', marginTop: '14px', padding: '14px 16px', fontSize: '16px', fontWeight: '700', boxSizing: 'border-box' }}>💬 Enviar no WhatsApp →</button>
-      <div className="small" style={{ textAlign: 'center', marginTop: '10px' }}>Resposta rápida • Seg a Sex 8h-12h e 14h-18h</div>
+      <button type="submit" className="btn btn-green btn-whatsapp-full">💬 Enviar no WhatsApp →</button>
+      <div className="small small-centered">Resposta rápida • Seg a Sex 8h-12h e 14h-18h</div>
     </form>
   )
 }

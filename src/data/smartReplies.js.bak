@@ -1,0 +1,43 @@
+// ADICIONADO - Atendimento inteligente | Não altera lógica atual, só sugere
+// Como usa: getSmartReply(device, texto) -> string ou null
+function norm(s) {
+  return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+}
+const RULES = [
+  { device: 'notebook', keys: ['nao liga', 'nao inicia', 'apagado', 'morto'], tip: 'Provável causa: fonte, bateria ou placa. A gente testa na hora aqui, orçamento grátis.' },
+  { device: 'notebook', keys: ['tela quebrada', 'tela trincada', 'tela preta', 'sem imagem'], tip: 'Provável causa: tela ou cabo flat. Temos troca de tela com teste na hora.' },
+  { device: 'notebook', keys: ['lento', 'travando', 'demora'], tip: 'Provável causa: HD cheio ou sistema pesado. Fazemos otimização e upgrade para SSD.' },
+  { device: 'notebook', keys: ['esquenta', 'desliga sozinho', 'ventilador'], tip: 'Provável causa: superaquecimento / pasta térmica. Fazemos limpeza interna completa.' },
+  { device: 'notebook', keys: ['nao carrega', 'carregador', 'bateria'], tip: 'Provável causa: carregador, conector ou bateria. Testamos com fonte original na hora.' },
+  { device: 'impressora', keys: ['nao imprime', 'nao puxa', 'atolou', 'papel preso', 'papel atolado'], tip: 'Provável causa: rolo ou papel atolado. Fazemos limpeza e destravamento na hora.' },
+  { device: 'impressora', keys: ['mancha', 'falha', 'borrado', 'listra'], tip: 'Provável causa: cartucho / cabeça suja. Fazemos limpeza e alinhamento.' },
+  { device: 'celular', keys: ['nao carrega', 'carregador', 'bateria'], tip: 'Provável causa: conector, cabo ou bateria. Testamos na hora, troca rápida.' },
+  { device: 'celular', keys: ['molhou', 'agua', 'caiu na agua'], tip: 'Não ligue ele! Traz logo que fazemos limpeza anticorrosiva. Quanto antes, maior a chance de salvar.' },
+  { device: 'celular', keys: ['tela quebrada', 'trincada', 'quebrou'], tip: 'Fazemos troca de tela com teste na hora e garantia.' },
+  { device: 'televisor', keys: ['nao liga', 'apagada', 'sem imagem'], tip: 'Provável causa: fonte ou placa. Fazemos diagnóstico com teste na hora.' },
+  { device: 'televisor', keys: ['sem som', 'chiado', 'sem audio'], tip: 'Provável causa: alto-falante ou placa de áudio. Testamos na hora.' },
+  { device: 'microondas', keys: ['nao esquenta', 'frio', 'nao aquece'], tip: 'Provável causa: magnetron ou capacitor. É um dos consertos que mais fazemos aqui.' },
+  { device: 'microondas', keys: ['faisca', 'faísca', 'barulho', 'estalo'], tip: 'Desliga da tomada e não usa mais! Pode ser placa de mica ou capacitor. Traz que a gente resolve.' },
+  { device: 'microondas', keys: ['prato nao gira', 'nao gira'], tip: 'Provável causa: motor do prato ou acoplador. Troca rápida.' },
+  { device: 'caixa de som', keys: ['sem som', 'nao toca', 'mudo'], tip: 'Provável causa: amplificador ou fonte. Testamos na hora.' },
+  { device: 'caixa de som', keys: ['chiado', 'ruido', 'estalo'], tip: 'Provável causa: potenciômetro, capacitor ou falante. Fazemos limpeza e troca.' },
+  { device: 'microfone', keys: ['sem som', 'nao funciona', 'baixo'], tip: 'Provável causa: cápsula, cabo ou bateria. Testamos na hora.' },
+  { device: 'microfone', keys: ['chiado', 'ruido', 'interferencia'], tip: 'Provável causa: interferência ou cabo. Testamos com outro receptor na hora.' },
+  { device: 'bateria', keys: ['nao carrega', 'nao segura', 'descarrega', 'viciada'], tip: 'Provável causa: bateria viciada ou fonte. Testamos a carga real na hora.' },
+  { device: 'mesa de som', keys: ['sem som', 'canal', 'nao sai som'], tip: 'Provável causa: canal, fader ou fonte. Testamos canal por canal na hora.' },
+  { device: 'mesa de som', keys: ['chiado', 'ruido', 'estalo'], tip: 'Provável causa: potenciômetro, fader ou capacitor. Fazemos limpeza e troca.' },
+  { device: 'hoverboard', keys: ['nao liga', 'nao carrega', 'apita', 'pisca'], tip: 'Provável causa: bateria ou placa. Não força, traz que testamos com segurança.' },
+]
+export function getSmartReply(device, text) {
+  const d = norm(device)
+  const t = norm(text)
+  if (!t || t.length < 3) return null
+  for (const r of RULES) {
+    if (d.includes(r.device) && r.keys.some((k) => t.includes(k))) return r.tip
+  }
+  // sem aparelho ou palavra genérica
+  if (t.includes('nao liga')) return 'Provável causa: fonte ou placa. Traz que testamos na hora, orçamento grátis.'
+  if (t.includes('nao carrega')) return 'Provável causa: fonte, cabo ou bateria. Testamos na hora.'
+  if (t.includes('chiado') || t.includes('ruido')) return 'Provável causa: potenciômetro ou capacitor. Fazemos limpeza e teste na hora.'
+  return null
+}
