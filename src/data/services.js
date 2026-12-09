@@ -60,7 +60,7 @@ export const SERVICES = [
   },
   {
     id: 'bateria-jbl',
-    title: 'Troca de Baterias - Caixas JBL',
+    title: 'Recuperação de Baterias - Caixas JBL',
     description: 'Recuperação e troca de bateria de todas as caixas JBL. PartyBox, Flip, Charge, Xtreme, Boombox, Go e outras. Sua caixa volta a segurar carga e tocar por horas como nova. Orçamento grátis.',
     image: '/bateria.png',
     alt: 'Bateria de caixa JBL em recuperação na Assistech',
