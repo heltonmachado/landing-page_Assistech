@@ -14,7 +14,7 @@ export default function Footer() {
       <div className="container rodape-grid">
         <div>
           <div className="logo-wrap">
-            <img src="/logo.png" alt="Assietch" width="52" height="52" />
+            <img src="/logo.png" alt="Assistech" width="52" height="52" />
             <div>
               <div className="logo-text">ASSIS<span>TECH</span></div>
               <div className="logo-sub">ASSISTÊNCIA TÉCNICA</div>

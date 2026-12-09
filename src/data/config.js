@@ -9,7 +9,7 @@
 // ============================================================
 export const CONFIG = {
   // Nome da marca exibido no site
-  businessName: 'Assietch',
+  businessName: 'Assistech',
   // WhatsApp: só números, com DDI + DDD (ex: 55 + 91 + número)
   // Pode vir do .env (VITE_WHATSAPP_NUMBER) ou usar o valor abaixo
   whatsappNumber: import.meta.env.VITE_WHATSAPP_NUMBER || '5591985995059',

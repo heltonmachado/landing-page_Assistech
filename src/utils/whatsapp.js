@@ -20,10 +20,10 @@ export function whatsappLink(message) {
 /** Textos padrão usados nos botões do site */
 export const WHATSAPP_MESSAGES = {
   // Botão genérico do Header, CTA, Footer e botão flutuante
-  generic: 'Olá Assietch! Quero orçamento grátis!',
+  generic: 'Olá Assistech! Quero orçamento grátis!',
   // Formulário: monta mensagem com aparelho + problema digitado
   lead: (device, problem) =>
-    `Olá Assietch! Meu ${device} está com problema: ${problem || 'preciso de orçamento'}. Pode me ajudar?`,
+    `Olá Assistech! Meu ${device} está com problema: ${problem || 'preciso de orçamento'}. Pode me ajudar?`,
   // Card de serviço: ex: "Meu notebook está com problema..."
-  service: (device) => `Olá Assietch! Meu ${device} está com problema. Quero orçamento grátis!`,
+  service: (device) => `Olá Assistech! Meu ${device} está com problema. Quero orçamento grátis!`,
 }

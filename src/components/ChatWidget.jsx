@@ -7,7 +7,7 @@ import { whatsappLink, WHATSAPP_MESSAGES } from '../utils/whatsapp'
 export default function ChatWidget() {
   const [open, setOpen] = useState(false)
   const [messages, setMessages] = useState([
-    { from: 'bot', text: 'Olá! 👋 Sou o assistente da Assietch. Clique numa pergunta abaixo:' }
+    { from: 'bot', text: 'Olá! 👋 Sou o assistente da Assistech. Clique numa pergunta abaixo:' }
   ])
   const [isTyping, setIsTyping] = useState(false)
   const [typingText, setTypingText] = useState('')
@@ -46,7 +46,7 @@ export default function ChatWidget() {
       {open && (
         <div className="chat-box">
           <div className="chat-header">
-            <strong>Assietch 💬</strong>
+            <strong>Assistech 💬</strong>
             <span>Online agora • Responde na hora</span>
             <button onClick={() => setOpen(false)}>✕</button>
           </div>
